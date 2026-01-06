@@ -1,0 +1,165 @@
+/* Base Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", system-ui, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111;
+  line-height: 1.7;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 96px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav a {
+  margin-left: 36px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+  position: relative;
+}
+
+/* subtle underline hover */
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -6px;
+  width: 0;
+  height: 1px;
+  background: #000;
+  transition: width 0.3s ease;
+}
+
+.nav a:hover::after {
+  width: 100%;
+}
+
+/* Hero */
+.hero {
+  padding: 140px 96px;
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  font-weight: 600;
+  margin-bottom: 28px;
+  letter-spacing: -0.5px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 48px;
+}
+
+/* CTA */
+.cta {
+  padding: 16px 36px;
+  background: #000;
+  color: #fff;
+  border: none;
+  font-size: 14px;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.cta:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Services */
+.services {
+  padding: 120px 96px;
+  background: #f6f6f6;
+}
+
+.services h2 {
+  font-size: 38px;
+  margin-bottom: 56px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.card {
+  background: #fff;
+  padding: 48px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+  font-size: 20px;
+  margin-bottom: 18px;
+}
+
+.card p {
+  font-size: 15px;
+  color: #555;
+}
+
+/* Why Us */
+.why-us {
+  padding: 120px 96px;
+  max-width: 900px;
+}
+
+.why-us h2 {
+  font-size: 38px;
+  margin-bottom: 28px;
+}
+
+.why-us p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+/* Contact */
+.contact {
+  padding: 120px 96px;
+  background: #f6f6f6;
+}
+
+.contact h2 {
+  font-size: 38px;
+  margin-bottom: 28px;
+}
+
+.contact p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Footer */
+.footer {
+  padding: 48px 96px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  color: #777;
+}

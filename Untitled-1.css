@@ -1,0 +1,105 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+  background-color: #ffffff;
+  color: #111;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 24px 80px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 600;
+}
+
+.nav a {
+  margin-left: 32px;
+  text-decoration: none;
+  color: #111;
+  font-size: 14px;
+}
+
+/* Hero */
+.hero {
+  padding: 120px 80px;
+  max-width: 900px;
+}
+
+.hero h1 {
+  font-size: 56px;
+  font-weight: 600;
+  margin-bottom: 24px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.cta {
+  padding: 14px 32px;
+  border: none;
+  background: #000;
+  color: #fff;
+  font-size: 14px;
+  cursor: pointer;
+}
+
+/* Services */
+.services {
+  padding: 100px 80px;
+  background: #f7f7f7;
+}
+
+.services h2 {
+  font-size: 36px;
+  margin-bottom: 40px;
+}
+
+.service-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: #fff;
+  padding: 40px;
+  font-size: 16px;
+}
+
+/* Why Us */
+.why-us {
+  padding: 100px 80px;
+}
+
+.why-us h2 {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.why-us p {
+  font-size: 18px;
+  color: #555;
+}
+
+/* Footer */
+.footer {
+  padding: 40px 80px;
+  border-top: 1px solid #eee;
+  font-size: 14px;
+  color: #777;
+}
